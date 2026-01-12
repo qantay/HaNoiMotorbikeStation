@@ -1,0 +1,61 @@
+header{
+    background-color: teal;
+    margin:0;
+}
+
+
+h1{
+    margin:0;
+    color:white;
+    text-align: center;
+}
+
+body {
+    padding: 0;
+    margin:0;
+    background-color: white;
+}
+
+.nav-items button{
+    border:none;
+    background-color: white;
+    color:teal;
+}
+
+.isActive{
+    background:teal;
+    color:white;
+}
+
+.search-bar{
+    /* border-radius: 0.4rem; */
+    border-top-left-radius: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
+    /* border:none; */
+    border: 1.8px solid teal;
+}
+input:focus {
+    outline: none;
+    box-shadow: none; /* Optional: Remove any shadow if present */
+}
+
+#search-btn{
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0.5rem;
+    border-bottom-right-radius: 0.5rem;
+    /* border:none; */
+    background-color: teal;
+    color:white;
+}
+.footer{
+    background-color: teal;
+    position: fixed;
+    bottom: 0;
+    left:0;
+    right:0;
+    padding:1rem;
+}
+.footer div{
+    color:white;
+}
